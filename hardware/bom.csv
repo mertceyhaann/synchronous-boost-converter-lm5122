@@ -1,24 +1,28 @@
-Function,Part number,Manufacturer,Quantity
-Synchronous boost controller,LM5122QMHX/NOPB,TI,1
-"Power inductor, 15 uH",7443641500,Wurth Elektronik,1
-"Power MOSFET, 60 V, 1.7 mOhm",IPB017N06N3 G,Infineon,2
-"Current sense resistor, 2 mOhm, 3 W",WSLP25122L000FEA,Vishay,1
-Inrush NTC thermistor,MF72-001.5D15,Cantherm,1
-"Input capacitor, 470 uF, 35 V",UCD1V471MNL6GS,Nichicon,2
-"Output capacitor, 120 uF, 35 V polymer",35SVPF120M,Panasonic,4
-"Output HF capacitor, 4.7 uF, 50 V X7R",GRM31CR71H475KA12L,Murata,2
-"VCC capacitor, 1 uF, 25 V X7R",GRM21BR71E105KA99L,Murata,1
-"BST, SS and RES capacitors, 100 nF, 50 V",GRM21BR71H104KA01L,Murata,3
-"VIN capacitor, 100 nF, 50 V",GRM21BR71H104KA01L,Murata,1
-"COMP capacitor, 22 nF",C0603C223K5RACTU,Kemet,1
-"COMP HF capacitor, 330 pF",C0603C331K5RACTU,Kemet,1
-"SLOPE capacitor, 0.47 uF",GRM188R71E474KA12D,Murata,1
-"FB upper resistor, 191 kOhm",CR0805-FX-1913ELF,Bourns,1
-"FB lower resistor, 10 kOhm",CRCW080510K0FKEA,Vishay,1
-"RT (frequency) resistor, 36.5 kOhm",CRCW080536K5FKEA,Vishay,1
-"UVLO upper resistor, 49.9 kOhm",CRCW080549K9FKEA,Vishay,1
-"UVLO lower resistor, 8.06 kOhm",CRCW08058K06FKEA,Vishay,1
-"COMP resistor, 68.1 kOhm",CRCW080568K1FKEA,Vishay,1
-"OPT pull-up resistor, 100 kOhm",CRCW0805100KFKEA,Vishay,1
-"Gate resistor, 4.7 Ohm",CRCW08054R70FKEAHP,Vishay,2
-"SLOPE resistor, 8.06 kOhm",CRCW08058K06FKEA,Vishay,1
+Designator,Function,Part number,Manufacturer,Quantity
+U2,Synchronous boost controller,LM5122QMHX/NOPB,TI,1
+L1,"Power inductor, 6.8 uH",7443640680,Wurth Elektronik,1
+"Q1, Q2","Power MOSFET, 60 V, 1.4 mOhm",IPB014N06N,Infineon,2
+D1,"Bootstrap diode, 100 V, 1 A, SMA",ES1B,,1
+R1,"Current sense resistor, 2 mOhm, 3 W",WSLP25122L000FEA,Vishay,1
+F1,"Input fuse, 40 A",0456040.DR,Littelfuse,1
+J1,"Input terminal block, 10.16 mm, 76 A",1773976,Phoenix Contact,1
+J2,Output terminal block,1729018,Phoenix Contact,1
+"C5, C6","Input capacitor, 470 uF, 35 V",UCD1V471MNL6GS,Nichicon,2
+"C1, C2, C3, C4","Output capacitor, 120 uF, 35 V polymer",35SVPF120M,Panasonic,4
+"C7, C8","Output HF capacitor, 4.7 uF, 50 V X7R",GRM31CR71H475KA12L,Murata,2
+C15,"VCC capacitor, 10 uF, 25 V X5R",GRM21BR61E106KA73L,Murata,1
+"C10, C13","BST and RES capacitors, 0.47 uF, 50 V X7R",GRM21BR71H474KA88L,Murata,2
+C12,"Soft-start capacitor, 100 nF, 50 V",GRM21BR71H104KA01L,Murata,1
+C16,"VIN capacitor, 100 nF, 50 V",GRM21BR71H104KA01L,Murata,1
+C14,"VIN capacitor, 0.47 uF, 25 V X7R",GRM188R71E474KA12D,Murata,1
+C9,"COMP capacitor, 22 nF",C0603C223K5RACTU,Kemet,1
+C11,"COMP HF capacitor, 100 pF",C0603C101J5GACTU,Kemet,1
+R4,"COMP resistor, 68.1 kOhm",CRCW080568K1FKEA,Vishay,1
+R2,"FB upper resistor, 191 kOhm",CR0805-FX-1913ELF,Bourns,1
+R6,"FB lower resistor, 10 kOhm",CRCW080510K0FKEA,Vishay,1
+R11,"RT (frequency) resistor, 45.3 kOhm",CRCW080545K3FKEA,Vishay,1
+R9,"SLOPE resistor, 147 kOhm",CRCW0805147KFKEA,Vishay,1
+R3,"UVLO upper resistor, 49.9 kOhm",CRCW080549K9FKEA,Vishay,1
+R5,"UVLO lower resistor, 8.06 kOhm",CRCW08058K06FKEA,Vishay,1
+R8,"OPT pull-down resistor, 100 kOhm",CRCW0805100KFKEA,Vishay,1
+"R7, R10","Gate resistor, 4.7 Ohm",CRCW08054R70FKEAHP,Vishay,2
